@@ -1,0 +1,11 @@
+# Dependensi inti (wajib untuk web UI & upload PDF/DOCX)
+streamlit>=1.32.0
+pypdf>=4.0.0
+python-docx>=1.1.0
+transformers>=4.40.0
+torch>=2.2.0
+sentence-transformers>=2.6.0
+# Opsional: aktifkan untuk mode Deep Learning & Semantic Embeddings
+# transformers>=4.40.0
+# torch>=2.2.0
+# sentence-transformers>=2.6.0
